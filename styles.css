@@ -1,0 +1,32 @@
+.caja-elegante  {
+    background-color: #0a0a0a;  /* Fondo negro oscuro */
+    color: #ffffff;
+    padding: 25px;              /* Espacio por dentro para que el texto no pegue al borde */
+    margin: 20px auto;
+    width: 80%;
+    text-align: center;
+
+    /* EL BORDE BONITO: */
+    border: 1px solid #222222;   /* Línea delgada y gris oscura (muy sutil) */
+    border-radius: 8px;          /* Curvatura suave en las esquinas */
+}
+p {
+    color: #e0e0e0;       /* Todos los párrafos serán gris claro */
+    font-size: 18px;      /* Todos los párrafos tendrán este tamaño */
+    text-align: center;   /* Todos los párrafos estarán centrados */
+}
+
+h1, h2, h3 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-weight: 700; /* La hace ver imponente */
+    letter-spacing: 1px; /* Separa un poquito las letras para darle más elegancia */
+    text-align: center;
+}
+.contenedor-tres-columnas {
+    display: flex;                  /* Activamos Flexbox */
+    justify-content: space-between; /* Uno a la izq, uno al centro, uno a la der */
+    align-items: center;            /* Centrado vertical */
+    background-color: #111111;
+    padding: 20px;
+    width: 100%;                    /* Asegura que ocupe todo el ancho disponible */
+}
